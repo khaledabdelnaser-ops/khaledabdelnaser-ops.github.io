@@ -1,0 +1,25 @@
+{
+  "id": "/app/",
+  "name": "المستشار خالد عبدالناصر — القانون الإماراتي",
+  "short_name": "خالد عبدالناصر",
+  "description": "مقالات وأحكام وأجوبة في القانون الإماراتي، مع حفظ المقالات والقراءة بدون إنترنت",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/app/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1220",
+  "theme_color": "#0B1220",
+  "categories": ["education", "reference", "books"],
+  "icons": [
+    {"src": "/app/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/app/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "بحث", "url": "/app/#/search", "icons": [{"src": "/app/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "المحفوظات", "url": "/app/#/saved", "icons": [{"src": "/app/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
